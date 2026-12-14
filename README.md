@@ -30,14 +30,14 @@ Explore 2025 median wages and percentage pay gaps vs. the statewide baseline acr
 
 ```text
 ├── 01-Data/
-│   ├── raw/                  # 2025_Maryland_OEWS.xlsx & Maryland_Regional_Demographics.xlsx (Git LFS)
-│   └── processed/            # Cleaned OEWS, demographic summaries, merged dataset, & Tableau CSVs
+│   ├── raw/                  # 2025_Maryland_OEWS.xlsx and Maryland_Regional_Demographics.xlsx (Git LFS)
+│   └── processed/            # Cleaned OEWS, demographic summaries, merged dataset, and Tableau CSVs
 ├── Notebooks/                # Sequential Jupyter/Colab analysis notebooks
 │   ├── 01_Ingestion.ipynb
 │   ├── 03_Exploratory_Data_Analysis.ipynb
 │   └── 04_Statistical_Modeling.ipynb
 ├── Docs/                     # Project documentation (Ingestion, EDA, Statistical Modeling, Final Report)
-└── Images/                   # Saved high-resolution visualizations & residual diagnostic plots
+└── Images/                   # Saved final visualizations and residual diagnostic plots
 ```
 
 ---
