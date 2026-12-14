@@ -98,3 +98,8 @@ DATA205-Final-Project-Fall-2026/
   - Maryland Department of Planning — *2025 Regional Population and Racial/Ethnic Share Projections* (U.S. Census Bureau)
     
 - **Tools and Libraries:** Python (`pandas`, `numpy`, `scipy`, `statsmodels`, `scikit-learn`, `matplotlib`, `seaborn`), Google Colab, Tableau, and GitHub (with Git LFS for raw `.xlsx` files).
+
+--- 
+## Author & Acknowledgements
+- **Author:** Rin Hwang — [GitHub (`@p3nny-lan3`)](https://github.com/p3nny-lan3)
+- **Acknowledgements:** Thank you to Professor Mais Alraee, Professor Rebin Muhammed, Professor Hossein Zare, Professor Maisha Maliha, and the entire Data Science Department. I would also like to thank my DATA 2025 classmates for their support and feedback throughout the semester.
