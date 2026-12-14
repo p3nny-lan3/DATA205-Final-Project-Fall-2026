@@ -17,7 +17,7 @@ This project explores how occupational pay varies across Maryland using merged *
 
 ---
 
-## Data Sources & Tech Stack
+## Data Sources and Tech Tools Used
 * **Data Sources:**
   * Maryland Department of Labor — *2025 Occupational Employment and Wage Statistics (OEWS), All Areas*
   * Maryland Department of Planning — *2025 Regional Population and Racial/Ethnic Share Projections* (U.S. Census Bureau)
