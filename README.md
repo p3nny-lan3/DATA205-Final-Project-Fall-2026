@@ -17,21 +17,6 @@ This project explores how occupational pay varies across Maryland using merged *
 
 ---
 
-## Repository Structure
-```text
-├── 01-Data/
-│   ├── raw/                  # 2025_Maryland_OEWS.xlsx & Maryland_Regional_Demographics.xlsx (Git LFS)
-│   └── processed/            # Cleaned OEWS, demographic summaries, merged dataset, & Tableau CSVs
-├── Notebooks/                # Sequential Jupyter/Colab analysis notebooks
-│   ├── 01_Ingestion.ipynb
-│   ├── 03_Exploratory_Data_Analysis.ipynb
-│   └── 04_Statistical_Modeling.ipynb
-├── Docs/                     # Project documentation (Ingestion, EDA, Statistical Modeling, Final Report)
-└── Images/                   # Saved high-resolution visualizations & residual diagnostic plots
-```
-
----
-
 ## Data Sources & Tech Stack
 * **Data Sources:**
   * Maryland Department of Labor — *2025 Occupational Employment and Wage Statistics (OEWS), All Areas*
