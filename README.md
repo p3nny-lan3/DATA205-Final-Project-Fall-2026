@@ -2,6 +2,7 @@
 
 **Author:** Rin Hwang  
 **Course:** DATA 205 Capstone in Data Science (Fall 2026)  
+**Institution:** Montgomery College
 
 ---
 
