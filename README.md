@@ -26,19 +26,51 @@ Explore 2025 median wages and percentage pay gaps vs. the statewide baseline acr
 - **Knowledge-based Roles Swing Widely by Location:** Across 630 multi-region occupations, the exact same job pays a median of **$17,524.50 (+31.4%)** more in Maryland's highest-paying LWDA than its lowest-paying one. Knowledge-based fields average a **60.0%** regional spread (with **Legal** swinging **+116.9%**), while service roles like **Healthcare Support (+8.8%)** pay almost the same everywhere.
 
 ---
-## Repository Structure
+
+## Repository Elements
 
 ```text
+DATA205-Final-Project-Fall-2026/
 ├── 01-Data/
-│   ├── raw/                  # 2025_Maryland_OEWS.xlsx and Maryland_Regional_Demographics.xlsx (Git LFS)
-│   └── processed/            # Cleaned OEWS, demographic summaries, merged dataset, and Tableau CSVs
-├── Notebooks/                # Sequential Jupyter/Colab analysis notebooks
-│   ├── 01_Ingestion.ipynb
-│   ├── 03_Exploratory_Data_Analysis.ipynb
-│   └── 04_Statistical_Modeling.ipynb
-├── Docs/                     # Project documentation (Ingestion, EDA, Statistical Modeling, Final Report)
-└── Images/                   # Saved final visualizations and residual diagnostic plots
+│   ├── raw/
+│   └── processed/
+├── Notebooks/
+├── Docs/
+└── Images/
+├── .gitattributes        # Track raw Excel datasets via Git LFS since files are big
+├── README.md
 ```
+
+### 1. Root Configuration and Overview
+- **`.gitattributes`**: Git Large File Storage (Git LFS) configuration file tracking raw Excel datasets (`*.xlsx`) so large binary data files resolve cleanly without bloating standard Git history.
+* **`README.md`**: Main repository landing page summarizing project goals, key statistical findings, repository structure, and reproduction steps.
+
+### 2. `01-Data/` (Raw & Processed Datasets)
+- **`01-Data/raw/`**: Original unmodified source spreadsheets stored via Git LFS:
+  - `2025_Maryland_OEWS.xlsx`: 2025 annual employment and wage distributions from the Maryland Department of Labor (`All Areas` tab).
+  - `Maryland_Regional_Demographics.xlsx`: 2025 county-level population and racial/ethnic composition projections from the Maryland Department of Planning (`Regional_Share` tab).
+- **`01-Data/processed/`**: Clean, analysis-ready CSV tables generated sequentially by the ingestion and modeling notebooks:
+  - `MD_OEWS_Cleaned.csv`: Standardized annual wage dataset with occupation hierarchy flags (`is_total`, `is_major_group`, `is_detailed`).
+  - `MD_LWDA_Demographics_Summary.csv`: County demographics aggregated into Maryland's 13 LWDAs with engineered `minority_pct`.
+  - `MD_Wage_Demographics_Merged.csv`: Master modeling dataset joining all 14 geographic areas (13 LWDAs + Statewide) with `log_median_wage`, `sector_name`, and `is_rural`.
+  - `MD_LWDA_Tableau_Summary.csv`: Region-level summary metrics (raw median wages, dollar gaps, and percentage gaps vs. statewide median) for Tableau.
+  - `MD_Tableau_LWDA_Map.csv`: County-to-LWDA crosswalk mapping all 24 Maryland jurisdictions for choropleth mapping in Tableau.
+
+### 3. `Notebooks/` (Code & Analysis Pipeline)
+- **`01_Ingestion.ipynb`**: Fetches raw Git LFS spreadsheets directly into memory, standardizes headers, isolates detailed 6-digit occupations, maps counties to LWDAs, and exports cleaned CSVs.
+- **`03_Exploratory_Data_Analysis.ipynb`**: Computes baseline descriptive statistics, normalizes wage skewness via natural log transformation (`3.62` to `0.64`), analyzes regional/sectoral spreads, and generates exploratory figures.
+- **`04_Statistical_Modeling.ipynb`**: Executes hypothesis tests (paired *t*-test, Welch's *t*-test, one-way ANOVA, Chi-Square), VIF multicollinearity checks, OLS fixed-effects regressions (`HC3` robust standard errors), machine learning model comparisons (Ridge, OLS, Gradient Boosting, Decision Tree, Random Forest), residual diagnostics, and Tableau exports.
+
+### 4. `Docs/` (Written Reports & Supporting Documentation)
+- **`Final_Report.pdf`**: Complete capstone written report covering introduction, data sources, cleaning methodology, descriptive statistics, econometric/ML results, visualizations, and policy implications.
+- **`Ingestion_Documentation.pdf`**: Technical documentation detailing raw data ingestion, cleaning rules, and feature engineering steps.
+- **`EDA_Documentation.pdf`**: Summary of exploratory research questions, regional/sectoral findings, and dataset limitations.
+- **`Statistical_Modeling_Documentation.pdf`**: Full documentation of hypothesis test outputs, VIF checks, nested OLS specifications, and machine learning model comparisons.
+- **`Sources.pdf`**: Data dictionary and source documentation covering dataset publishers, download links, included/excluded records, variable definitions, and data suppression caveats.
+- **`References.pdf`**: Citations and links for regional/occupational frameworks (Rural Maryland Council, MD Labor LWDAs, BLS SOC system), statistical methods, and Python/Tableau software documentation.
+
+### 5. `Images/` (Saved Visualizations)
+- Contains high-resolution PNG figures exported from the notebooks for the final report and presentation (including `rf_feature_importance_pillars.png`, wage skewness distributions, sector comparisons, and OLS residual diagnostic plots).
 
 ---
 
