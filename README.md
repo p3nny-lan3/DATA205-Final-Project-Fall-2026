@@ -27,6 +27,13 @@ Explore 2025 median wages and percentage pay gaps vs. the statewide baseline acr
 - **Knowledge-based Roles Swing Widely by Location:** Across 630 multi-region occupations, the exact same job pays a median of **$17,524.50 (+31.4%)** more in Maryland's highest-paying LWDA than its lowest-paying one. Knowledge-based fields average a **60.0%** regional spread (with **Legal** swinging **+116.9%**), while service roles like **Healthcare Support (+8.8%)** pay almost the same everywhere.
 
 ---
+## Limitations
+* **Unweighted Occupation Counts:** OEWS regional summaries weight every 6-digit occupation code equally rather than by total employment volume.
+
+* **Small-Sample Suppression:** MD Labor suppresses wage/employment values for small employer samples, resulting in more reported detailed roles in urban hubs (e.g., 567 in Montgomery LWDA) than in smaller jurisdictions (e.g., 284 in Carroll LWDA).
+  
+* **Workplace vs. Residence:** OEWS measures wages where jobs are physically located rather than where residents live, so cross-county commuting is not captured.
+---
 
 ## Repository Elements
 
@@ -44,7 +51,8 @@ DATA205-Final-Project-Fall-2026/
 
 ### 1. Root Configuration and Overview
 - **`.gitattributes`**: Git Large File Storage (Git LFS) configuration file tracking raw Excel datasets (`*.xlsx`) so large binary data files resolve cleanly without bloating standard Git history.
-* **`README.md`**: Main repository landing page summarizing project goals, key statistical findings, repository structure, and reproduction steps.
+  
+- **`README.md`**: Main repository landing page summarizing project goals, key statistical findings, repository structure, and reproduction steps.
 
 ### 2. `01-Data/` (Raw & Processed Datasets)
 - **`01-Data/raw/`**: Original unmodified source spreadsheets stored via Git LFS:
@@ -72,6 +80,14 @@ DATA205-Final-Project-Fall-2026/
 
 ### 5. `Images/` (Saved Visualizations)
 - Contains high-resolution PNG figures exported from the notebooks for the final report and presentation (including `rf_feature_importance_pillars.png`, wage skewness distributions, sector comparisons, and OLS residual diagnostic plots).
+
+--- 
+
+## How to Reproduce
+1. Clone this repository (`git lfs pull` if running locally, or run directly in Google Colab via the raw Git LFS URLs built into the notebooks).
+2. Run **`01_Ingestion.ipynb`** to clean the 2025 OEWS and demographic files and output `MD_Wage_Demographics_Merged.csv`.
+3. Run **`03_Exploratory_Data_Analysis.ipynb`** to reproduce summary statistics, skewness checks, and sector/regional charts.
+4. Run **`04_Statistical_Modeling.ipynb`** to execute the hypothesis tests, VIF checks, OLS fixed-effects models, Random Forest benchmarks, and Tableau crosswalk exports (`MD_LWDA_Tableau_Summary.csv` and `MD_Tableau_LWDA_Map.csv`).
 
 ---
 
