@@ -11,6 +11,12 @@ This project explores how occupational pay varies across Maryland using merged *
 
 ---
 
+## Interactive Tableau Map
+Explore 2025 median wages and percentage pay gaps vs. the statewide baseline across all 24 Maryland jurisdictions and 13 LWDAs:
+* **[View the Interactive Maryland Wage Gap Map on Tableau Public](https://public.tableau.com/app/profile/rin.hwang/viz/MarylandRegionalOccupationalWageGaps2025/MarylandMedianAnnualWageandRawPayGapbyLWDAin2025?publish=yes)**
+
+---
+
 ## Key Findings
 
 - **What You Do Matters Most:** Career sector accounts for **94.27%** of predictive importance in our Random Forest model and roughly **56%** of total log-wage variance in OLS fixed-effects regressions. High-skill fields like **Computer and Mathematical** (`$126,981` median) and **Management** (`$125,704` median) earn more than triple service sectors like **Food Preparation and Serving** (`$36,305` median).
