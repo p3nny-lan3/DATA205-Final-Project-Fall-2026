@@ -85,9 +85,12 @@ DATA205-Final-Project-Fall-2026/
 
 ## How to Reproduce
 1. Clone this repository (`git lfs pull` if running locally, or run directly in Google Colab via the raw Git LFS URLs built into the notebooks).
-2. Run **`01_Ingestion.ipynb`** to clean the 2025 OEWS and demographic files and output `MD_Wage_Demographics_Merged.csv`.
-3. Run **`03_Exploratory_Data_Analysis.ipynb`** to reproduce summary statistics, skewness checks, and sector/regional charts.
-4. Run **`04_Statistical_Modeling.ipynb`** to execute the hypothesis tests, VIF checks, OLS fixed-effects models, Random Forest benchmarks, and Tableau crosswalk exports (`MD_LWDA_Tableau_Summary.csv` and `MD_Tableau_LWDA_Map.csv`).
+   
+3. Run **`01_Ingestion.ipynb`** to clean the 2025 OEWS and demographic files and output `MD_Wage_Demographics_Merged.csv`.
+   
+5. Run **`03_Exploratory_Data_Analysis.ipynb`** to reproduce summary statistics, skewness checks, and sector/regional charts.
+   
+7. Run **`04_Statistical_Modeling.ipynb`** to execute the hypothesis tests, VIF checks, OLS fixed-effects models, Random Forest benchmarks, and Tableau crosswalk exports (`MD_LWDA_Tableau_Summary.csv` and `MD_Tableau_LWDA_Map.csv`).
 
 ---
 
@@ -100,6 +103,7 @@ DATA205-Final-Project-Fall-2026/
 - **Tools and Libraries:** Python (`pandas`, `numpy`, `scipy`, `statsmodels`, `scikit-learn`, `matplotlib`, `seaborn`), Google Colab, Tableau, and GitHub (with Git LFS for raw `.xlsx` files).
 
 --- 
-## Author & Acknowledgements
+## Author and Acknowledgements
 - **Author:** Rin Hwang — [GitHub (`@p3nny-lan3`)](https://github.com/p3nny-lan3)
+  
 - **Acknowledgements:** Thank you to Professor Mais Alraee, Professor Rebin Muhammed, Professor Hossein Zare, Professor Maisha Maliha, and the entire Data Science Department. I would also like to thank my DATA 2025 classmates for their support and feedback throughout the semester.
