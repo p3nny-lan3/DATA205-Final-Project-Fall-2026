@@ -1,4 +1,4 @@
-# Analyzing Occupational Wage Gaps Across Maryland
+# Occupational Wage Gaps Across Maryland
 **Author:** Rin Hwang  
 **Course:** DATA 205 Capstone in Data Science (Fall 2026)  
 
